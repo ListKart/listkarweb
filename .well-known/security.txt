@@ -1,5 +1,5 @@
-Contact: mailto:security@getlistkart.com
+Contact: mailto:security@listkart.com
 Expires: 2027-01-01T00:00:00.000Z
 Preferred-Languages: en, hi
-Canonical: https://getlistkart.com/.well-known/security.txt
-Policy: https://getlistkart.com/privacy.html
+Canonical: https://listkart.com/.well-known/security.txt
+Policy: https://listkart.com/privacy.html

@@ -64,7 +64,7 @@ const faqContent = `<div class="blog-header" style="background-color: var(--whit
         <div style="margin-top: 4rem; padding: 3rem 2rem; background-color: var(--primary-color); color: white; border-radius: 24px; text-align: center;">
             <h3 style="font-size: 1.75rem; margin-bottom: 1.5rem;">Still have questions?</h3>
             <p style="font-size: 1.1rem; margin-bottom: 2rem; opacity: 0.9;">Our team is here to help you get the most out of ListKart.</p>
-            <a href="mailto:support@getlistkart.com" style="display: inline-flex; padding: 1rem 2.5rem; background-color: white; color: var(--primary-color); border-radius: 50px; font-weight: 800; text-decoration: none; transition: transform 0.2s;">
+            <a href="mailto:support@listkart.com" style="display: inline-flex; padding: 1rem 2.5rem; background-color: white; color: var(--primary-color); border-radius: 50px; font-weight: 800; text-decoration: none; transition: transform 0.2s;">
                 Email Support
             </a>
         </div>

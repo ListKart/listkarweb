@@ -57,7 +57,7 @@
                 {
                     "type": "header",
                     "key": "host",
-                    "value": "getlistkart.com"
+                    "value": "listkart.com"
                 }
             ],
             "destination": "/.well-known/assetlinks.json"

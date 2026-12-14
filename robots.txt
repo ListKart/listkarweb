@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://getlistkart.com/sitemap.xml
+Sitemap: https://listkart.com/sitemap.xml

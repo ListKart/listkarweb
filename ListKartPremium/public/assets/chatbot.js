@@ -63,7 +63,7 @@
             },
             support: {
                 keywords: ["help", "support", "bug", "problem", "issue", "contact", "email"],
-                response: "Need help? Email us at **support@getlistkart.com**. We're always happy to assist! 📧"
+                response: "Need help? Email us at **support@listkart.com**. We're always happy to assist! 📧"
             },
             thanks: {
                 keywords: ["thanks", "thank you", "shukriya", "dhanyawad", "awesome", "great", "nice", "love it"],
