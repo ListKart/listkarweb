@@ -2022,25 +2022,32 @@ header {
 }
 
 /* Cards & Feature Panels */
-.feature-card,
-.solution-card,
 .about-card,
-.vision-card,
-.card {
+.about-section .container > div,
+.solutions-spotlight .spotlight-item,
+.features-section .feature-item,
+.features-section .feature-card,
+.how-it-works .step-card,
+.how-it-works .step,
+.perfect-for .perfect-card,
+.languages-section .lang-card,
+.support .support-card {
     background: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 20px;
-    box-shadow: 0 4px 20px -4px rgba(15, 23, 42, 0.05);
+    box-shadow: 0 4px 20px -4px rgba(15, 23, 42, 0.06);
     transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
-.feature-card:hover,
-.solution-card:hover,
 .about-card:hover,
-.vision-card:hover,
-.card:hover {
+.solutions-spotlight .spotlight-item:hover,
+.features-section .feature-item:hover,
+.features-section .feature-card:hover,
+.how-it-works .step-card:hover,
+.how-it-works .step:hover,
+.perfect-for .perfect-card:hover {
     transform: translateY(-4px);
-    border-color: rgba(25, 152, 58, 0.28);
+    border-color: rgba(25, 152, 58, 0.3);
     box-shadow: 0 18px 36px -10px rgba(15, 23, 42, 0.1);
 }
 
@@ -2049,8 +2056,43 @@ section {
     padding: 88px 0;
 }
 
-section:nth-of-type(even) {
+.about-section,
+.features-section,
+.perfect-for,
+.global-map-section {
     background-color: #f8fafc;
+}
+
+.solutions-spotlight,
+.how-it-works,
+.languages-section {
+    background-color: #ffffff;
+}
+
+/* Dark Professional Footer & Support */
+.support {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #f8fafc;
+}
+
+.support h2,
+.support h3,
+.support p {
+    color: #f8fafc;
+}
+
+footer {
+    background-color: #0b1120 !important;
+    color: #94a3b8 !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+footer a {
+    color: #cbd5e1 !important;
+}
+
+footer a:hover {
+    color: #22c55e !important;
 }
 
 /* Responsive Hero */
