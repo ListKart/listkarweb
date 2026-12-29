@@ -1926,3 +1926,147 @@ footer {
 .hero-content > *:nth-child(2) { animation-delay: 0.2s; }
 .hero-content > *:nth-child(3) { animation-delay: 0.3s; }
 .hero-content > *:nth-child(4) { animation-delay: 0.4s; }
+
+
+/* ==========================================================================
+   Professional UI & Visual Polish (Preserving Green-Orange ListKart Brand)
+   ========================================================================== */
+
+body {
+    color: #0f172a;
+    background-color: #ffffff;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .brand-list, .brand-kart {
+    font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.025em;
+}
+
+/* Header & Navigation */
+header {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+/* Hero Section */
+.hero {
+    background:
+        radial-gradient(circle at 12% 20%, rgba(25, 152, 58, 0.07) 0%, transparent 45%),
+        radial-gradient(circle at 88% 30%, rgba(255, 152, 0, 0.08) 0%, transparent 45%),
+        linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    padding: 130px 0 90px;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 4rem;
+}
+
+.hero-text h1,
+.hero-title {
+    font-size: clamp(2.5rem, 4.5vw, 3.75rem);
+    line-height: 1.12;
+    font-weight: 800;
+    margin-bottom: 1.25rem;
+}
+
+.hero-text p {
+    font-size: 1.125rem;
+    color: #475569;
+    max-width: 540px;
+    margin-bottom: 2rem;
+}
+
+.hero-image img {
+    border-radius: 24px;
+    box-shadow:
+        0 25px 50px -12px rgba(15, 23, 42, 0.14),
+        0 0 0 1px rgba(15, 23, 42, 0.05);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.hero-image img:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 30px 60px -15px rgba(15, 23, 42, 0.18),
+        0 0 0 1px rgba(25, 152, 58, 0.15);
+}
+
+/* Primary Buttons */
+.btn-primary,
+.cta-button,
+.google-play-btn {
+    background: linear-gradient(135deg, #19983a 0%, #15803d 100%);
+    color: #ffffff;
+    border-radius: 12px;
+    font-weight: 600;
+    box-shadow: 0 8px 20px -4px rgba(25, 152, 58, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-primary:hover,
+.cta-button:hover,
+.google-play-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px -4px rgba(25, 152, 58, 0.45);
+    filter: brightness(1.04);
+}
+
+/* Cards & Feature Panels */
+.feature-card,
+.solution-card,
+.about-card,
+.vision-card,
+.card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px -4px rgba(15, 23, 42, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.feature-card:hover,
+.solution-card:hover,
+.about-card:hover,
+.vision-card:hover,
+.card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(25, 152, 58, 0.28);
+    box-shadow: 0 18px 36px -10px rgba(15, 23, 42, 0.1);
+}
+
+/* Section Rhythm */
+section {
+    padding: 88px 0;
+}
+
+section:nth-of-type(even) {
+    background-color: #f8fafc;
+}
+
+/* Responsive Hero */
+@media (max-width: 968px) {
+    .hero {
+        padding: 110px 0 64px;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        text-align: center;
+    }
+
+    .hero-text p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
