@@ -2218,3 +2218,88 @@ section h2 {
     letter-spacing: 0.04em;
     text-transform: uppercase;
 }
+
+
+/* ==========================================================================
+   Ultra-Premium Global Button System
+   ========================================================================== */
+.btn,
+.btn-primary,
+.btn-nav,
+.cta-button,
+.google-play-btn,
+.sticky-btn,
+button[type="submit"] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    padding: 0.85rem 1.75rem;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: linear-gradient(135deg, #19983a 0%, #059669 100%);
+    color: #ffffff !important;
+    font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+    font-weight: 600;
+    font-size: 0.98rem;
+    letter-spacing: 0.01em;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow:
+        0 10px 24px -6px rgba(25, 152, 58, 0.45),
+        0 2px 6px -1px rgba(15, 23, 42, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+                filter 0.22s ease;
+}
+
+.btn:hover,
+.btn-primary:hover,
+.btn-nav:hover,
+.cta-button:hover,
+.google-play-btn:hover,
+.sticky-btn:hover,
+button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        0 16px 30px -6px rgba(25, 152, 58, 0.55),
+        0 4px 10px -2px rgba(15, 23, 42, 0.15),
+        inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    filter: brightness(1.05);
+}
+
+.btn:active,
+.btn-primary:active,
+.btn-nav:active,
+.cta-button:active,
+.google-play-btn:active,
+.sticky-btn:active,
+button[type="submit"]:active {
+    transform: translateY(0) scale(0.98);
+}
+
+.btn-secondary,
+.btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.85rem 1.75rem;
+    border-radius: 14px;
+    border: 1px solid #cbd5e1;
+    background: rgba(255, 255, 255, 0.9);
+    color: #0f172a !important;
+    font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    transition: all 0.2s ease;
+}
+
+.btn-secondary:hover,
+.btn-outline:hover {
+    border-color: #19983a;
+    color: #19983a !important;
+    background: #f0fdf4;
+    transform: translateY(-2px);
+}
