@@ -2303,3 +2303,61 @@ button[type="submit"]:active {
     background: #f0fdf4;
     transform: translateY(-2px);
 }
+
+
+/* ==========================================================================
+   Editorial Warm SaaS Theme (Inspired by #faf9f5 + Plus Jakarta Sans)
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+body {
+    background-color: #faf9f5 !important;
+    color: #1f1e1d !important;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif !important;
+}
+
+h1, h2, h3, h4, .brand-list, .brand-kart {
+    font-family: 'Plus Jakarta Sans', 'Outfit', system-ui, sans-serif !important;
+    letter-spacing: -0.025em;
+}
+
+header {
+    background: rgba(250, 249, 245, 0.9) !important;
+    border-bottom: 1px solid #e7e5df !important;
+}
+
+.hero {
+    background-color: #faf9f5 !important;
+    background-image:
+        radial-gradient(at 15% 15%, rgba(25, 152, 58, 0.08) 0px, transparent 50%),
+        radial-gradient(at 85% 25%, rgba(255, 152, 0, 0.08) 0px, transparent 50%) !important;
+    border-bottom: 1px solid #e7e5df !important;
+}
+
+.about-section,
+.features-section,
+.perfect-for,
+.global-map-section {
+    background-color: #f5f4ef !important;
+}
+
+.solutions-spotlight,
+.how-it-works,
+.languages-section {
+    background-color: #faf9f5 !important;
+}
+
+.about-card,
+.about-section .container > div,
+.solutions-spotlight .spotlight-item,
+.features-section .feature-item,
+.features-section .feature-card,
+.how-it-works .step-card,
+.how-it-works .step,
+.perfect-for .perfect-card,
+.languages-section .lang-card,
+.support .support-card {
+    background: #ffffff !important;
+    border: 1px solid #e7e5df !important;
+    box-shadow: 0 2px 12px rgba(31, 30, 29, 0.04) !important;
+}
